@@ -1,0 +1,20 @@
+{
+  "name": "citationsystem",
+  "version": "1.0.0",
+  "description": "A unified system to flag a script with errors without actually throwing an error and keep multiple errors for access. This is mainly intended as a way to inform user of errors rather than developers.",
+  "license": "ISC",
+  "author": "Sam",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "clean": "rimraf javascript",
+    "prebuild": "npm run clean",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "typescript": "^6.0.3"
+  },
+  "devDependencies": {
+    "rimraf": "^6.1.3"
+  }
+}
